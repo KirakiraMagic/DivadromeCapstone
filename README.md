@@ -1,10 +1,14 @@
 # Divadrome
-the public repository for the ATLAS capstone project Divadrome.
+The public repository for the ATLAS capstone project Divadrome.
 
-Executable was too big to upload to github, will try another way.
+Download the game: https://kirakiramagic.itch.io/divadrome
+
+View the webpage: https://kirakiramagic.github.io/DivadromeCapstone/
 
 ## Concept
 Divadrome is a genre mashing rhythm and platforming game where you jump, spin, and strike poses on beat. Play as the fashionable Diva and overcome a bleak brutalist enviroment with your sassy dance moves.
+
+![Divadrome thumbnail](media/ThumbnailImage.png)
 
 ## Character Controller
 
@@ -43,11 +47,19 @@ If the player gets an input wrong, a fail animation will play that takes 1 beat.
 ## Character Model and Animation
 The character model and animations were made in Blender. All animations were animated at 30s for a beat's length of time so they could all be scaled.
 
+<img src="media/DivaCharacterImage1.png" alt="Diva character model jumping" width="42%"> <img src="media/DivaCharacterImage2.png" alt="Diva character model posing" width="57%">
+
 ## Enviroment Modeling
-The enviroments were greyboxed in Godot using CSG combiner meshes and then exported to Blender. The meshes were then uv unwrapped and layed out on found textures of buildings.
+The enviroments were greyboxed in Godot using CSG combiner meshes and then exported to Blender. The meshes were then uv unwrapped and layed out o
+n found textures of buildings.
+
+![Environment model](media/EnviromentModelImage1.png)
 
 ## Logo/Graphic Design
 The logo was made with the fonts Shuttleblock and TT Autonomus in Adobe Illustrator. It was made to evoke Y2K styles as well as a slightly more rigid vibe with the font choice for "drome"
+
+<img src="divadromeLogo.svg" alt="Divadrome logo" width="60%">
+<img src="divadromeIcon.svg" alt="Divadrome icon" width="30%">
 
 ## Level Objects
 ### Pose Spotlight
@@ -62,3 +74,24 @@ This platform phases in and out of existance, toggling at a specific interval of
 Similar to the alternating platform but with more control. Appears or dissapears at a set time within an interval that loops.
 ### Rhythmic Path Platform
 This platform travels along a path in a set amount of movement per defined beat interval.
+
+## Process
+
+### First Prototypes
+
+The original prototypes of Divadrome were all about the jumping. I had used the Kenny 3D platforming starter kit to get a head start on prototyping and made platforms that switched on and off with the beat
+
+![First prototype alternating platforms](media/FirstPrototypeAlternatingPlatforms.png)
+
+The next thing I prototyped were platforms that lit up when you landed on them on the beat. I would love to bring back more enviromental interactivity in the future but it was cut due to scope issues.
+
+![First prototype light-up platforms](media/FirstPrototypeLightupPlatform.png)
+
+These early prototypes had more moves including dashes that happened to the beat and ground pounds that would make the player reach the ground in exactly one beat's time no matter the player's current height if pressed on beat using raycasts to calculate a velocity. These moves were later scrapped for simplicity.
+
+### Second Prototypes
+
+After the character became more familiar to what is now in the game, there was a test level before the one that currently exists. It was mostly a very linear layout of challenges that taught the players all the mechanics one at a time, but didn't really present much that was interesting other than demoing the controller.
+
+![Second prototype overview](media/OldLevel1.png)
+![Old prototype closeup](media/OldLevelCloseup.png)
