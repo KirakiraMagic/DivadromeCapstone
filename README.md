@@ -60,8 +60,7 @@ n found textures of buildings.
 ## Logo/Graphic Design
 The logo was made with the fonts Shuttleblock and TT Autonomus in Adobe Illustrator. It was made to evoke Y2K styles as well as a slightly more rigid vibe with the font choice for "drome"
 
-<img src="divadromeLogo.svg" alt="Divadrome logo" width="60%">
-<img src="divadromeIcon.svg" alt="Divadrome icon" width="30%">
+<img src="divadromeLogo.svg" alt="Divadrome logo" width="50%"> <img src="divadromeIcon.svg" alt="Divadrome icon" width="30%">
 
 ## Level Objects
 ### Pose Spotlight
