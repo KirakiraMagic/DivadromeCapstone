@@ -5,6 +5,8 @@ Download the game: https://kirakiramagic.itch.io/divadrome
 
 View the webpage: https://kirakiramagic.github.io/DivadromeCapstone/
 
+Private Source Repository: https://github.com/KirakiraMagic/capstone-rhythmgame-dance
+
 ## Concept
 Divadrome is a genre mashing rhythm and platforming game where you jump, spin, and strike poses on beat. Play as the fashionable Diva and overcome a bleak brutalist enviroment with your sassy dance moves.
 
